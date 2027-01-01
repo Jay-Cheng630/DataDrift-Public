@@ -1,0 +1,85 @@
+{
+  "Record": {
+    "Id": "5a28dbe3-789c-4159-a811-005e15fa2010",
+    "Name": "V0.1.0 compatibility fixture",
+    "OriginalPath": "C:\\DataDriftExamples\\Original",
+    "TargetPath": "C:\\DataDriftExamples\\Target",
+    "Method": "Junction",
+    "Paused": false,
+    "BackupPaths": null
+  },
+  "Snapshot": {
+    "SchemaVersion": 1,
+    "Id": "394caa1b-fdc9-4e93-b785-d443f2a6f4f4",
+    "RecordId": "5a28dbe3-789c-4159-a811-005e15fa2010",
+    "Started": "1970-01-01T00:00:00+00:00",
+    "Finished": "1970-01-01T00:00:00+00:00",
+    "Original": {
+      "Endpoint": {
+        "Path": "C:\\DataDriftExamples\\Original",
+        "Kind": "Junction",
+        "LinkTarget": "C:\\DataDriftExamples\\Target",
+        "Identity": {
+          "VolumeSerial": 1,
+          "FileId": 42
+        },
+        "Error": null,
+        "LinkIdentity": {
+          "VolumeSerial": 1,
+          "FileId": 43
+        },
+        "ErrorCode": null
+      },
+      "Files": [],
+      "Coverage": {
+        "State": "Complete",
+        "Files": 0,
+        "LogicalBytes": 0,
+        "UniqueLogicalBytes": 0,
+        "Limitations": [],
+        "Stable": true
+      }
+    },
+    "Target": {
+      "Endpoint": {
+        "Path": "C:\\DataDriftExamples\\Target",
+        "Kind": "Directory",
+        "LinkTarget": null,
+        "Identity": {
+          "VolumeSerial": 1,
+          "FileId": 42
+        },
+        "Error": null,
+        "LinkIdentity": null,
+        "ErrorCode": null
+      },
+      "Files": [],
+      "Coverage": {
+        "State": "Complete",
+        "Files": 0,
+        "LogicalBytes": 0,
+        "UniqueLogicalBytes": 0,
+        "Limitations": [],
+        "Stable": true
+      }
+    }
+  },
+  "Assessment": {
+    "Findings": [
+      {
+        "Kind": "Normal",
+        "ObservedAt": "1970-01-01T00:00:00+00:00",
+        "Path": "C:\\DataDriftExamples\\Original",
+        "Evidence": {
+          "Baseline": "1970-01-01T00:00:00.0000000\u002B00:00: Junction; \u8EAB\u4EFD FileSystemIdentity { VolumeSerial = 1, FileId = 42 }",
+          "Current": "Junction; \u539F\u8EAB\u4EFD FileSystemIdentity { VolumeSerial = 1, FileId = 42 }; \u76EE\u6807\u8EAB\u4EFD FileSystemIdentity { VolumeSerial = 1, FileId = 42 }",
+          "Basis": "\u5DF2\u68C0\u67E5\u8303\u56F4\u5185\u539F\u76EE\u5F55\u4E0E\u9884\u671F\u76EE\u6807\u4E3A\u540C\u4E00\u5BF9\u8C61\u3002"
+        },
+        "Limitations": [],
+        "ManualCheck": "\u4EBA\u5DE5\u6838\u5B9E\u76EE\u5F55\u6765\u6E90\u53CA\u5E94\u7528\u5F53\u524D\u4F7F\u7528\u4F4D\u7F6E\uFF1B\u89C2\u5BDF\u65F6\u95F4\u4E0D\u662F\u5B9E\u9645\u53D1\u751F\u65F6\u95F4\uFF0C\u672A\u5F52\u56E0\u5230\u5199\u5165\u8FDB\u7A0B\u3002",
+        "FirstObservedAt": null
+      }
+    ]
+  },
+  "ContentChecks": null
+}

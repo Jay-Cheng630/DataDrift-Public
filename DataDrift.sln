@@ -1,0 +1,36 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataDrift.Core", "src\DataDrift.Core\DataDrift.Core.csproj", "{301CA978-06D6-4D40-840D-38F7F80B5671}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataDrift.Windows", "src\DataDrift.Windows\DataDrift.Windows.csproj", "{301CA978-06D6-4D40-840D-38F7F80B5672}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataDrift.App", "src\DataDrift.App\DataDrift.App.csproj", "{301CA978-06D6-4D40-840D-38F7F80B5673}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataDrift.Tests", "tests\DataDrift.Tests\DataDrift.Tests.csproj", "{301CA978-06D6-4D40-840D-38F7F80B5674}"
+EndProject
+Global
+ GlobalSection(SolutionConfigurationPlatforms) = preSolution
+  Debug|Any CPU = Debug|Any CPU
+  Release|Any CPU = Release|Any CPU
+ EndGlobalSection
+ GlobalSection(ProjectConfigurationPlatforms) = postSolution
+  {301CA978-06D6-4D40-840D-38F7F80B5671}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+  {301CA978-06D6-4D40-840D-38F7F80B5671}.Debug|Any CPU.Build.0 = Debug|Any CPU
+  {301CA978-06D6-4D40-840D-38F7F80B5671}.Release|Any CPU.ActiveCfg = Release|Any CPU
+  {301CA978-06D6-4D40-840D-38F7F80B5671}.Release|Any CPU.Build.0 = Release|Any CPU
+  {301CA978-06D6-4D40-840D-38F7F80B5672}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+  {301CA978-06D6-4D40-840D-38F7F80B5672}.Debug|Any CPU.Build.0 = Debug|Any CPU
+  {301CA978-06D6-4D40-840D-38F7F80B5672}.Release|Any CPU.ActiveCfg = Release|Any CPU
+  {301CA978-06D6-4D40-840D-38F7F80B5672}.Release|Any CPU.Build.0 = Release|Any CPU
+  {301CA978-06D6-4D40-840D-38F7F80B5673}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+  {301CA978-06D6-4D40-840D-38F7F80B5673}.Debug|Any CPU.Build.0 = Debug|Any CPU
+  {301CA978-06D6-4D40-840D-38F7F80B5673}.Release|Any CPU.ActiveCfg = Release|Any CPU
+  {301CA978-06D6-4D40-840D-38F7F80B5673}.Release|Any CPU.Build.0 = Release|Any CPU
+  {301CA978-06D6-4D40-840D-38F7F80B5674}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+  {301CA978-06D6-4D40-840D-38F7F80B5674}.Debug|Any CPU.Build.0 = Debug|Any CPU
+  {301CA978-06D6-4D40-840D-38F7F80B5674}.Release|Any CPU.ActiveCfg = Release|Any CPU
+  {301CA978-06D6-4D40-840D-38F7F80B5674}.Release|Any CPU.Build.0 = Release|Any CPU
+ EndGlobalSection
+EndGlobal

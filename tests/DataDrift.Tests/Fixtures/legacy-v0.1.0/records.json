@@ -1,0 +1,11 @@
+[
+  {
+    "Id": "5a28dbe3-789c-4159-a811-005e15fa2010",
+    "Name": "V0.1.0 compatibility fixture",
+    "OriginalPath": "C:\\DataDriftExamples\\Original",
+    "TargetPath": "C:\\DataDriftExamples\\Target",
+    "Method": "Junction",
+    "Paused": false,
+    "BackupPaths": null
+  }
+]

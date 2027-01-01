@@ -1,0 +1,10 @@
+<?xml version="1.0" ?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/DataDrift.Windows/DataDrift.Windows.csproj"/>
+    <None Update="Fixtures/legacy-v0.1.0/*.json" CopyToOutputDirectory="PreserveNewest"/>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,15 @@
+<?xml version="1.0" ?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>DataDrift</AssemblyName>
+    <ApplicationIcon>DataDrift.ico</ApplicationIcon>
+    <UseWPF>true</UseWPF>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="DataDrift.ico"/>
+    <Resource Include="DataDrift.png"/>
+    <ProjectReference Include="../DataDrift.Windows/DataDrift.Windows.csproj"/>
+  </ItemGroup>
+</Project>

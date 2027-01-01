@@ -1,0 +1,6 @@
+<?xml version="1.0" ?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../DataDrift.Core/DataDrift.Core.csproj"/>
+  </ItemGroup>
+</Project>

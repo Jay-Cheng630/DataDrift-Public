@@ -1,0 +1,27 @@
+name: Windows
+on:
+  push:
+    branches: [main, codex/monitor-0.7]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@26b0ec14cb23fa6904739307f278c14f94c95bf1 # v5
+        with:
+          global-json-file: global.json
+      - name: Build and test
+        shell: pwsh
+        run: |
+          ./scripts/Build.ps1 | Tee-Object -Variable results
+          if ($results -match '^SKIP (?!native (symbolic link|case-sensitive directory) setup:)') {
+            throw 'Unexpected integration test skip.'
+          }
